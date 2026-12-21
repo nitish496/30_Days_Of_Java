@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-labelledby="t d">
+  <title id="t">Course progress: 30 of 30 days completed</title>
+  <desc id="d">Thirty tiles, one per day, all completed</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .card { fill: #0b1220; }
+    .t { fill: #1e293b; animation: fill .5s ease-out forwards; }
+    .lab { font-size: 15px; fill: #94a3b8; letter-spacing: 1px; }
+    .pct { font-size: 15px; font-weight: 700; fill: #f89820; opacity: 0; animation: show .6s 2.6s forwards; }
+    @keyframes fill { to { fill: #f89820; } }
+    @keyframes show { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .t { fill: #f89820; } .pct { opacity: 1; } }
+  </style>
+  <rect class="card" width="900" height="110" rx="14"/>
+  <rect class="t" style="animation-delay:0.30s" x="14.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.37s" x="43.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.44s" x="72.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.51s" x="101.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.58s" x="130.8" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.65s" x="160.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.72s" x="189.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.79s" x="218.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.86s" x="247.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:0.93s" x="276.8" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.00s" x="306.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.07s" x="335.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.14s" x="364.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.21s" x="393.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.28s" x="422.8" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.35s" x="452.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.42s" x="481.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.49s" x="510.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.56s" x="539.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.63s" x="568.8" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.70s" x="598.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.77s" x="627.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.84s" x="656.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.91s" x="685.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:1.98s" x="714.8" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:2.05s" x="744.0" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:2.12s" x="773.2" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:2.19s" x="802.4" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:2.26s" x="831.6" y="30" width="22" height="22" rx="5"/>
+  <rect class="t" style="animation-delay:2.33s" x="860.8" y="30" width="22" height="22" rx="5"/>
+  <text class="lab" x="14" y="86">30 / 30 DAYS COMPLETED</text>
+  <text class="pct" x="886" y="86" text-anchor="end">100%</text>
+</svg>

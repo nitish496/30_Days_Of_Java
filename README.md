@@ -1,24 +1,26 @@
 <div align="center">
 
-# ☕ 30 Days of Java
+<img src="assets/banner.svg" alt="30 Days of Java: learn, practice, build, master" width="100%">
 
-### 📘 Learn • 💻 Practice • 🚀 Build • 🎯 Master
+<br>
+
+<p>
+  <img alt="Java 21+" src="https://img.shields.io/badge/Java-21%2B-f89820?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="30 day challenge" src="https://img.shields.io/badge/Challenge-30%20Days-5382a1?style=for-the-badge">
+  <img alt="Status: completed" src="https://img.shields.io/badge/Status-Completed-2ea44f?style=for-the-badge">
+  <a href="LICENSE"><img alt="License: CC BY-NC 4.0" src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=for-the-badge"></a>
+</p>
 
 > **Master Java from scratch in 30 days through structured lessons, hands-on coding, detailed notes, real-world examples, interview questions, and practical mini projects.**
 
-🟧 **Java 21+** • 📅 **30 Days Challenge** • 🟢 **Status: Completed** • 📄 **MIT License**
+<p>
+  <a href="#roadmap"><b>Roadmap</b></a> &nbsp;·&nbsp;
+  <a href="#inside"><b>What's inside</b></a> &nbsp;·&nbsp;
+  <a href="#structure"><b>Structure</b></a> &nbsp;·&nbsp;
+  <a href="#contribute"><b>Contribute</b></a>
+</p>
 
-### 📈 Course Progress
-
-## 📊 Progress
-
-```text
-██████████████████████████████  **100.0%**
-
-**Completed:** 30 / 30 Days
-```
-
-
+<img src="assets/progress.svg" alt="Course progress: 30 of 30 days completed" width="100%">
 
 </div>
 
@@ -41,6 +43,8 @@ Instead of jumping between random tutorials and videos, this repository follows 
 Whether you're learning Java for the first time or revising the fundamentals, this repository provides everything you need in one place.
 
 ---
+
+<a id="inside"></a>
 
 # ✨ What You'll Find
 
@@ -83,7 +87,12 @@ This repository is perfect for:
 
 ---
 
+<a id="structure"></a>
+
 # 📂 Repository Structure
+
+<details>
+<summary><b>Show the folder layout</b></summary>
 
 ```text
 30_Days_Of_Java/
@@ -115,9 +124,16 @@ This repository is perfect for:
     └── notes.md
 ```
 
+</details>
+
 ---
 
+<a id="roadmap"></a>
+
 # 🗺️ Learning Roadmap
+
+<details open>
+<summary><b>All 30 days</b></summary>
 
 | Day | Topic | Status |
 |------|-------------------------------|--------|
@@ -152,6 +168,8 @@ This repository is perfect for:
 | ✅ Day 29 | Mini Project | Completed |
 | ✅ Day 30 | Final Project | Completed |
 
+</details>
+
 ---
 
 # 🌟 Why This Repository?
@@ -173,6 +191,8 @@ This repository is perfect for:
 ✅ Open Source and Free to Learn
 
 ---
+
+<a id="contribute"></a>
 
 # 🤝 Contributions
 
