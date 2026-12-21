@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="t d">
+  <title id="t">30 Days of Java</title>
+  <desc id="d">Learn, Practice, Build, Master Java in 30 days</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16233b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f89820"/><stop offset="1" stop-color="#5382a1"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .title { font-size: 54px; font-weight: 700; fill: #f8fafc; letter-spacing: 0.5px; }
+    .sub   { font-size: 20px; font-weight: 500; fill: #94a3b8; letter-spacing: 3px; }
+    .w     { fill: #94a3b8; opacity: .55; animation: pick 8s infinite; }
+    .w2 { animation-delay: 2s; } .w3 { animation-delay: 4s; } .w4 { animation-delay: 6s; }
+    .tag   { font-size: 14px; fill: #64748b; letter-spacing: 1px; }
+    .in    { opacity: 0; animation: rise 1s .15s ease-out forwards; }
+    .in2   { opacity: 0; animation: rise 1s .45s ease-out forwards; }
+    .in3   { opacity: 0; animation: rise 1s .75s ease-out forwards; }
+    .steam { fill: none; stroke: #cbd5e1; stroke-width: 3; stroke-linecap: round; opacity: 0; animation: steam 3.2s infinite ease-in-out; }
+    .s2 { animation-delay: .8s; } .s3 { animation-delay: 1.6s; }
+    .sweep { animation: sweep 6s 1.5s infinite linear; }
+    @keyframes rise  { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(8px); } 35% { opacity: .75; } 100% { opacity: 0; transform: translateY(-14px); } }
+    @keyframes pick  { 0%,22% { fill: #f89820; opacity: 1; } 28%,100% { fill: #94a3b8; opacity: .55; } }
+    @keyframes sweep { from { transform: translateX(-300px); } to { transform: translateX(1200px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } .steam, .sweep { opacity: 0 !important; } .w { fill: #94a3b8; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <circle cx="790" cy="40" r="170" fill="#f89820" opacity=".06"/>
+    <circle cx="120" cy="230" r="150" fill="#5382a1" opacity=".08"/>
+    <rect y="228" width="900" height="12" fill="url(#accent)"/>
+    <rect class="sweep" y="228" width="260" height="12" fill="url(#shine)" opacity=".5"/>
+
+    <g transform="translate(70 88)"><g class="in">
+      <path class="steam" d="M30 18 q-8 -12 0 -24 q8 -12 0 -24"/>
+      <path class="steam s2" d="M52 18 q-8 -12 0 -24 q8 -12 0 -24"/>
+      <path class="steam s3" d="M74 18 q-8 -12 0 -24 q8 -12 0 -24"/>
+      <path d="M12 34 h86 v38 a30 30 0 0 1 -30 30 h-26 a30 30 0 0 1 -30 -30 z" fill="#f89820"/>
+      <path d="M98 46 h10 a16 16 0 0 1 0 32 h-14" fill="none" stroke="#f89820" stroke-width="8" stroke-linecap="round"/>
+      <rect x="2" y="112" width="106" height="9" rx="4.5" fill="#5382a1"/>
+    </g></g>
+
+    <text class="title in"  x="210" y="108">30 Days of Java</text>
+    <text class="sub in2" x="212" y="150">
+      <tspan class="w">LEARN</tspan><tspan fill="#475569"> · </tspan><tspan class="w w2">PRACTICE</tspan><tspan fill="#475569"> · </tspan><tspan class="w w3">BUILD</tspan><tspan fill="#475569"> · </tspan><tspan class="w w4">MASTER</tspan>
+    </text>
+    <text class="tag in3" x="212" y="190">Structured lessons · hands-on code · notes · interview questions · mini projects</text>
+  </g>
+</svg>
