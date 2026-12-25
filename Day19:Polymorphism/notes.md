@@ -149,7 +149,7 @@ class Circle extends Shape {
 public class Program8 {
     public static void main(String[] args) {
         // 🔮 PARENT Reference = CHILD Object
-        Shape shape = new Circle(7); 
+        Shape shape = new Circle(); 
         shape.calculateArea(); // Output: Area of Circle! (JVM decides at runtime)
     }
 }

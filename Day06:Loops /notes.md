@@ -284,7 +284,7 @@ Use nested loops to print this inverted pattern:
 
 # ⏭️ What's Next?
 
-Incredible job today! You have mastered the flow of time in your programs. In **Day 07**, we will tackle data storage at scale. We will explore **Arrays** so you can easily store hundreds of variables under a single name! 
+Incredible job today! You have mastered the flow of time in your programs. In **Day 07**, we will put nested loops to the test with **Pattern Printing**, drawing triangles, squares, and pyramids with nothing but loops! 
 
 ---
 

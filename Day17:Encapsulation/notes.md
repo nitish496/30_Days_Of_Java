@@ -19,7 +19,7 @@ Welcome to Day 17! 🚀 Today, we secure our objects. If you leave your variable
 **🎯 Objective:** Understand why we need security.
 ```java
 class Student {
-    int age; // Public by default. VERY DANGEROUS!
+    int age; // Not private: any class in the package can change it. VERY DANGEROUS!
 }
 
 public class BadExample {

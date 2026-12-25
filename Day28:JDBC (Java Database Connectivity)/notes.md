@@ -245,10 +245,11 @@ try {
     con = DriverManager.getConnection(URL);
     con.setAutoCommit(false);   // turn OFF auto-save
 
-    PreparedStatement ps = con.prepareStatement(
-            "UPDATE students SET marks = marks + 5 WHERE id = ?");
-    ps.setInt(1, 1);
-    ps.executeUpdate();
+    try (PreparedStatement ps = con.prepareStatement(
+            "UPDATE students SET marks = marks + 5 WHERE id = ?")) {
+        ps.setInt(1, 1);
+        ps.executeUpdate();
+    }
 
     con.commit();               // save all changes together
     System.out.println("Transaction committed.");

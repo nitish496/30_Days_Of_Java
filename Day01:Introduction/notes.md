@@ -345,4 +345,4 @@ multi-line comment.
 
 # ⏭️ What's Next?
 
-Amazing job finishing Day 1! Tomorrow, we will dive into **Variables, Data Types, and Operators**. You'll learn how to store information and make your programs perform real calculations!
+Amazing job finishing Day 1! Tomorrow, we will dive into **Variables and Data Types**. You'll learn how to store information in your programs!

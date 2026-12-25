@@ -89,8 +89,8 @@ class Students {
 
 public class Program4 {
     public static void main(String[] args) {
-        Students s3 = new Students("Alice", 20); 👩‍🎓
-        Students s4 = new Students("Bob", 19); 👨‍🎓
+        Students s3 = new Students("Alice", 20); // 👩‍🎓
+        Students s4 = new Students("Bob", 19); // 👨‍🎓
     }
 }
 ```
@@ -153,7 +153,7 @@ class Space {
     Space(String rocks) {
         // "this.rocks" refers to the class field.
         // "rocks" refers to the parameter passed in.
-        this.rocks = rocks; 👈 // My variable = Your parameter!
+        this.rocks = rocks; // 👈 My variable = Your parameter!
     }
 }
 ```
@@ -174,12 +174,12 @@ class Player {
     }
     
     Player(String name) {
-        this(); // 📞 Calls the No-Arg constructor above! MUST BE THE FIRST LINE.
+        this(); // 📞 Calls the No-Arg constructor above! MUST BE THE FIRST LINE (before Java 25).
         this.name = name;
     }
 }
 ```
-**⚠️ Mistake:** Writing `this()` on the second line of a constructor causes a compile error!
+**⚠️ Mistake:** Writing `this()` on the second line of a constructor causes a compile error in Java 24 and older! (Java 25 allows code before it, as long as that code doesn't use the object being built.)
 
 ---
 
@@ -254,8 +254,8 @@ class StudentRecord {
 # ⭐ 5 Challenge Programs
 1. 🏦 Write a `Bank` class with a constructor that sets the starting `balance` to `500`. Create an object and print the balance.
 2. 📱 Create a `Mobile` class. Write 3 overloaded constructors (Default, 1-Param, 2-Param).
-3. 💥 Purposely create a syntax error by putting `this()` on the second line of a constructor. Observe the error.
-4. 🛑 Purposely create a syntax error by adding `void` before a constructor name. Watch it fail to initialize objects!
+3. 💥 Purposely create a syntax error by putting `this()` on the second line of a constructor. Observe the error (on Java 25+ it compiles, so try it with `javac --release 21`).
+4. 🛑 Purposely add `void` before a constructor name. There is no error: Java treats it as a normal method. Watch it fail to initialize objects!
 5. 🔗 Write an `Employee` class that chains 3 different constructors together using `this()`.
 
 ---

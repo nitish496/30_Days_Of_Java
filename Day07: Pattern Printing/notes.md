@@ -210,7 +210,7 @@ for (int row = 1; row <= size; row++) {
 
 Don't panic if your patterns look like modern art at first; these are completely normal mistakes!
 - 😅 **The Vertical Line Bug:** Using `System.out.println("*");` inside the inner loop. This forces every single star onto a new line! **Fix:** Always use `System.out.print("*");` for the inner loop.
-- 😅 **Forgetting the "Enter" Key:** Forgetting to put an empty `System.out.println();` outside the inner loop. **Fix:** If you forget this, Java will print one massive, infinite horizontal line!
+- 😅 **Forgetting the "Enter" Key:** Forgetting to put an empty `System.out.println();` outside the inner loop. **Fix:** If you forget this, Java will print the whole pattern on one long horizontal line!
 - 😅 **Confusing `i` and `j`:** Beginners love using `i` and `j` as variables and instantly forget which one is which. **Fix:** Name your variables `row` and `col` so your brain instantly knows what they do!
 
 ---

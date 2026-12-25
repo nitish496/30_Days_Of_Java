@@ -143,7 +143,7 @@ for (int i = 0; i < arr.length - 1; i++) { // Stop before last index!
 
 # ⚠️ Common Mistakes & Best Practices
 
-❌ **`IndexOutOfBoundsException`:** Trying to access `arr[5]` on a 5-item array. Last index is `4`!
+❌ **`ArrayIndexOutOfBoundsException`:** Trying to access `arr[5]` on a 5-item array. Last index is `4`!
 ❌ **Using `<= length`:** Writing `for(int i=0; i <= arr.length; i++)`. Always use strictly `<`.
 ✅ **Dynamic Loops:** Never hardcode lengths. Always use `arr.length` in your loops.
 ✅ **Safe Max/Min:** Never initialize `max = 0`. Always initialize `max = arr[0]`.
@@ -165,7 +165,7 @@ for (int i = 0; i < arr.length - 1; i++) { // Stop before last index!
 > `.length` is an Array property. `.length()` is a String method.
 
 **5. How do you truly copy an array?**
-> You must create a new array and manually copy each item over using a loop. `arr2 = arr1` just points both variables to the same memory!
+> You must create a new array and copy each item over, either with a loop or with `arr.clone()` / `Arrays.copyOf()`. `arr2 = arr1` just points both variables to the same memory!
 
 ---
 
@@ -175,7 +175,7 @@ for (int i = 0; i < arr.length - 1; i++) { // Stop before last index!
 2. Memory is contiguous, making index access lightning fast.
 3. Indexing starts at `0`, and ends at `length - 1`.
 4. `new int[5]` creates the array and auto-fills it with `0`.
-5. The `IndexOutOfBoundsException` is Java punishing you for counting past the end!
+5. The `ArrayIndexOutOfBoundsException` is Java punishing you for counting past the end!
 
 ---
 
