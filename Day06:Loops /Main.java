@@ -160,7 +160,7 @@ public class Main {
 End of Day 06
 
 Next Topic:
-Arrays
+Pattern Printing
 
 ==========================================
 */

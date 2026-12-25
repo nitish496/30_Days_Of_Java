@@ -212,14 +212,14 @@ public class Main {
         int[] numbers6 = {10, 20, 50, 40, 30};
 
         int largest = numbers6[0];
-        int secondLargest = numbers6[0];
+        int secondLargest = Integer.MIN_VALUE; // smaller than any element
 
         for (int index = 1; index < numbers6.length; index++) {
 
             if (numbers6[index] > largest) {
                 secondLargest = largest;
                 largest = numbers6[index];
-            } else if (numbers6[index] > secondLargest) {
+            } else if (numbers6[index] > secondLargest && numbers6[index] != largest) {
                 secondLargest = numbers6[index];
             }
 

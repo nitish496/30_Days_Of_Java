@@ -101,7 +101,7 @@ class Animal {
 }
 
 class Pet extends Animal {
-    String name = "Labrador"; // Variable Shadowing
+    String name = "Labrador"; // Variable Hiding
 
     public void display() {
         System.out.println("Child name  : " + name);
