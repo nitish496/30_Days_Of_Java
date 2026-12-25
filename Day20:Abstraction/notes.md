@@ -1,7 +1,3 @@
-Here is the absolute final, perfectly structured **Markdown Cheat Sheet** for Day 20, built *exactly* around the 10 programs you just provided! 
-
-Click **Copy code** and add this masterpiece directly to your GitHub repository! 🚀✨
-
 # 📅 Day 20 – Abstraction
 
 Welcome to Day 20! 🚀 Today, we conquer the third pillar of OOP: **Abstraction**. 

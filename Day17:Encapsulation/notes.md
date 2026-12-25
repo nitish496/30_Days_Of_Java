@@ -1,7 +1,3 @@
-This version has been thoroughly checked. The Java code is 100% syntactically correct, the Markdown spacing is flawless, the emojis render perfectly, and the structure is ultra-refined for GitHub. 
-
-Click **Copy code** and commit this masterpiece to your repository! 🚀✨
-
 # 📅 Day 17 – Encapsulation
 
 Welcome to Day 17! 🚀 Today, we secure our objects. If you leave your variables exposed, anyone can change them and break your software. We are going to lock our data inside a digital vault! 🏦

@@ -1,5 +1,3 @@
-Here is the absolute maximum-density, zero-fluff version, refined to the extreme. It is stripped down to pure technical facts and code.
-
 # 📅 Day 13 – Wrapper Classes & Autoboxing
 
 ✅ Wrapper Classes | ✅ Autoboxing | ✅ Unboxing | ✅ Parsing | ✅ ArrayList Integration
