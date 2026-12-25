@@ -6,10 +6,7 @@ public class Program08 {
 
     public static void main(String[] args) {
 
-        try {
-            FileWriter fileWriter = new FileWriter("student_notes.txt");
-            BufferedWriter writer = new BufferedWriter(fileWriter);
-
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter("student_notes.txt"))) {
             writer.write("Student Name: Rahul");
             writer.newLine();
 
@@ -21,8 +18,6 @@ public class Program08 {
 
             writer.write("Marks: 88");
             writer.newLine();
-
-            writer.close();
 
             System.out.println("Data written successfully using BufferedWriter.");
         } catch (IOException exception) {

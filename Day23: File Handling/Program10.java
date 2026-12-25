@@ -24,10 +24,8 @@ public class Program10 {
         System.out.print("Enter marks: ");
         String marks = scanner.nextLine();
 
-        try {
-            BufferedWriter writer = new BufferedWriter(
-                    new FileWriter(FILE_NAME, true)
-            );
+        try (BufferedWriter writer = new BufferedWriter(
+                new FileWriter(FILE_NAME, true))) {
 
             writer.write("Name: " + name);
             writer.newLine();
@@ -39,8 +37,6 @@ public class Program10 {
             writer.newLine();
             writer.write("------------------------------");
             writer.newLine();
-
-            writer.close();
 
             System.out.println("Student record added successfully.");
         } catch (IOException exception) {
@@ -56,10 +52,8 @@ public class Program10 {
             return;
         }
 
-        try {
-            BufferedReader reader = new BufferedReader(
-                    new FileReader(FILE_NAME)
-            );
+        try (BufferedReader reader = new BufferedReader(
+                new FileReader(FILE_NAME))) {
 
             String line;
             boolean hasRecords = false;
@@ -68,8 +62,6 @@ public class Program10 {
                 System.out.println(line);
                 hasRecords = true;
             }
-
-            reader.close();
 
             if (!hasRecords) {
                 System.out.println("No student records found.");
@@ -90,10 +82,8 @@ public class Program10 {
         System.out.print("Enter roll number to search: ");
         String requiredRollNumber = scanner.nextLine();
 
-        try {
-            BufferedReader reader = new BufferedReader(
-                    new FileReader(FILE_NAME)
-            );
+        try (BufferedReader reader = new BufferedReader(
+                new FileReader(FILE_NAME))) {
 
             String nameLine;
             boolean studentFound = false;
@@ -117,8 +107,6 @@ public class Program10 {
                     break;
                 }
             }
-
-            reader.close();
 
             if (!studentFound) {
                 System.out.println("Student record not found.");
@@ -153,6 +141,11 @@ public class Program10 {
 
         do {
             displayMenu();
+
+            if (!scanner.hasNextLine()) {
+                System.out.println("\nNo more input. Program closed.");
+                break;
+            }
 
             try {
                 choice = Integer.parseInt(scanner.nextLine());
