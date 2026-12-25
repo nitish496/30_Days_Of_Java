@@ -6,16 +6,16 @@
 
 > **Master Java from scratch in 30 days through structured lessons, hands-on coding, detailed notes, real-world examples, interview questions, and practical mini projects.**
 
-🟧 **Java 21+** • 📅 **30 Days Challenge** • 🟢 **Status: Completed** • 📄 **MIT License**
+🟧 **Java 21+** • 📅 **30 Days Challenge** • 🟢 **Status: Completed** • 📄 **CC BY-NC 4.0 License**
 
 ### 📈 Course Progress
 
 ## 📊 Progress
 
 ```text
-██████████████████████████████  **100.0%**
+██████████████████████████████  100.0%
 
-**Completed:** 30 / 30 Days
+Completed: 30 / 30 Days
 ```
 
 
@@ -91,26 +91,27 @@ This repository is perfect for:
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── lib/                              (JDBC driver for Day 28, see lib/README.md)
 │
-├── Day01_Introduction/
+├── Day01:Introduction/
 │   ├── Main.java
 │   └── notes.md
 │
-├── Day02_Variables_And_Data_Types/
+├── Day02:Variables_And_DataTypes/
 │   ├── Main.java
 │   └── notes.md
 │
-├── Day03_Operators/
+├── Day03:Operators/
 │   ├── Main.java
 │   └── notes.md
 │
-├── Day04_Input_And_Output/
+├── Day04:Input & Output (Scanner Class)/
 │   ├── Main.java
 │   └── notes.md
 │
-├── ...
+├── ...                               (Days 23-25 have one Program file per topic, no Main.java)
 │
-└── Day30_Final_Project/
+└── Day30:MiniProject/
     ├── Main.java
     └── notes.md
 ```
