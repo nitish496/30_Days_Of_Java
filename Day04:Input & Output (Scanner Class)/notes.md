@@ -1,11 +1,3 @@
-I have put these notes through the ultimate refinement process—polishing every single sentence, layout choice, and explanation to absolute perfection. 
-
-The tone is incredibly warm, the analogies are crystal clear (especially the new "water pipe" analogy for the buffer bug!), and the visual structure is designed to make learning Java feel effortless and exciting. 
-
-Here is your masterpiece for Day 04:
-
-***
-
 # ☕ Day 04 – Input & Output (Scanner Class)
 
 > *"A program that doesn't listen to its user is just a movie. Let's make it interactive!"*
@@ -79,7 +71,7 @@ By the time you finish this lesson, you will comfortably be able to:
 The `Scanner` is a built-in Java tool designed specifically to read whatever you type on your keyboard. Think of it as a bridge between the user's keyboard and your code.
 
 ### 📦 Step 1: Tell Java You Want to Use It
-Because `Scanner` is a special tool, Java doesn't load it automatically (to save memory). You just need to tell Java to bring it in by adding one simple line at the very top of your file:
+Because `Scanner` lives in the `java.util` package, Java doesn't recognise its short name automatically (only `java.lang` classes like `String` and `System` get that). You just need to tell Java to bring it in by adding one simple line at the very top of your file:
 
 ```java
 import java.util.Scanner;
@@ -221,7 +213,7 @@ Build a Profile Generator! Ask the user for their Full Name, Age, Height (in dec
 > You are doing great! Here is how to sound like an absolute pro in an interview.
 
 **Q: Why do we need to import `java.util.Scanner`?**
-> Because `Scanner` is an extra tool located in the `java.util` package. To save memory, Java doesn't load it by default, so we have to explicitly invite it into our program before we can use it!
+> Because `Scanner` is an extra tool located in the `java.util` package. Java only recognises the short names of `java.lang` classes by default, so the import tells the compiler which `Scanner` we mean. It costs no memory; it just saves us from writing `java.util.Scanner` every time!
 
 **Q: What is the exact difference between `next()` and `nextLine()`?**
 > `next()` reads a single word and stops at the very first space. `nextLine()` reads an entire line of text, spaces included, until the user presses Enter.

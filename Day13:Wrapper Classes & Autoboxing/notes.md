@@ -1,5 +1,3 @@
-Here is the absolute maximum-density, zero-fluff version, refined to the extreme. It is stripped down to pure technical facts and code.
-
 # 📅 Day 13 – Wrapper Classes & Autoboxing
 
 ✅ Wrapper Classes | ✅ Autoboxing | ✅ Unboxing | ✅ Parsing | ✅ ArrayList Integration
@@ -135,7 +133,7 @@ public class Program6 {
 2. **`parseInt()` vs `valueOf()`?** `parseInt` returns primitive; `valueOf` returns Object.
 3. **Are Wrappers mutable?** No. Completely Immutable.
 4. **Why isn't Java 100% OOP?** Relies on raw primitives for processing speed.
-5. **Parse "Hello" as Boolean?** Safely returns `false` (only exactly `"true"` returns true).
+5. **Parse "Hello" as Boolean?** Safely returns `false` (only `"true"`, in upper or lower case, returns true).
 
 ---
 

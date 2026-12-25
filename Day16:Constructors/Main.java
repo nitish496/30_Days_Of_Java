@@ -146,7 +146,7 @@ class Space {
     }
     
     void displayz() {
-        System.out.println("Blockholes: " + blackholes);
+        System.out.println("Blackholes: " + blackholes);
         System.out.println("Rocks: " + rocks);
         System.out.println("Numbers: " + numbers);
     }
@@ -166,7 +166,7 @@ class Player {
     }
     
     Player(String name) {
-        this(); // Must be the first line
+        this(); // Must be the first line (before Java 25)
         this.name = name;
         System.out.println("One-parameter");
     }
@@ -223,7 +223,7 @@ class Singer {
 class StudentRecord {
     String name;
     int age;
-    int attendence;
+    int attendance;
     
     StudentRecord() {
         this("Unknown");
@@ -240,17 +240,17 @@ class StudentRecord {
         System.out.println("Two parameter constructor");
     }
     
-    StudentRecord(String name, int age, int attendence) {
+    StudentRecord(String name, int age, int attendance) {
         this.name = name;
         this.age = age;
-        this.attendence = attendence;
+        this.attendance = attendance;
         System.out.println("Three parameter constructor");
     }
     
     void displayer() {
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
-        System.out.println("Attendence: " + attendence);
+        System.out.println("Attendance: " + attendance);
     }
 }
 

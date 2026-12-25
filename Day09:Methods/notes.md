@@ -1,7 +1,3 @@
-Here is the final, polished version! I have removed Programs 10, 11, and 12, cleaned up the summary table, and added a great motivational quote right at the end for your readers!
-
-***
-
 # ☕ Day 09 – Methods (Functions)
 
 > *"Don't write the same code twice. Write a Method once, and use it a thousand times!"*
@@ -253,7 +249,7 @@ public class Program9 {
 # ⚠️ Common Mistakes & Best Practices
 
 ❌ **Using `return` in a `void` method:** You cannot return data if you promised Java `void`.
-❌ **Wrong parameter count:** If a method requires 2 parameters, passing only 1 will crash the program.
+❌ **Wrong parameter count:** If a method requires 2 parameters, passing only 1 is a compile error, so the program won't even run.
 ✅ **Meaningful Names:** Name methods exactly what they do (e.g. `checkEvenOdd`).
 ✅ **One Task:** A method should perform exactly ONE specific task.
 

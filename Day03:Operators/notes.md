@@ -1,9 +1,3 @@
-I have carefully refined your Day 03 notes. I removed the unnecessary filler (like "Programs Covered"), tightened up the explanations to be punchy and professional, and applied the premium, highly-visual formatting we established for Day 2. 
-
-Here is your masterfully polished Day 03 lesson!
-
-***
-
 # ☕ Day 03 – Operators
 
 > *"Code is like a recipe. Variables are your ingredients, and operators are the tools you use to mix them together!"*
@@ -109,7 +103,7 @@ The modulus operator returns the **remainder** after division.
 
 ```java
 System.out.println(10 % 3); // Output: 1 
-// (Because 10 divided by 3 is 9, leaving a remainder of 1)
+// (Because 3 fits into 10 three times (3 x 3 = 9), leaving a remainder of 1)
 ```
 
 **Real-world uses for Modulus:**

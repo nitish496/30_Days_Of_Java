@@ -1,9 +1,3 @@
-I caught a detail during my check! In the previous version, I condensed the cheat sheet down to 8 programs, but your actual Java code has **10 distinct programs**. 
-
-To make it truly 100% GitHub-ready and perfectly matching your code file, I have expanded the notes back to exactly **10 Programs**, flawlessly aligned with the code you just wrote. 
-
-Everything is checked, perfectly spaced, and completely ready. Click **Copy code** and post it to GitHub! 🚀✨
-
 # 📅 Day 18 – Inheritance
 
 Welcome to Day 18! 🚀 Today, we unlock code reusability! Instead of writing the same code over and over, we will learn how to make a Child class inherit properties from a Parent class using the `extends` keyword! 🧬
@@ -103,7 +97,7 @@ class Animal {
 }
 
 class Pet extends Animal {
-    String name = "Labrador"; // Variable Shadowing!
+    String name = "Labrador"; // Variable Hiding!
 
     public void display() {
         System.out.println("Child Name  : " + name);

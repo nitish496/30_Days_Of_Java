@@ -1,7 +1,3 @@
-Here is the absolute final, perfectly refined, 100% GitHub-ready version for Day 15. It is incredibly dense, visually stunning, and stripped of all fluff. 
-
-Click **Copy code** and commit it directly! 🚀
-
 # 📅 Day 15 – Classes & Objects
 
 ✅ Classes | ✅ Objects | ✅ Multiple Instances | ✅ References | ✅ Stack vs Heap
@@ -24,6 +20,7 @@ A **Class** is the blueprint used to define data and behavior. An **Object** is 
 public class Student {
     // 1. Instance Variables (Fields)
     String name;
+    int age;
     
     // 2. Methods (Behavior)
     void study() {

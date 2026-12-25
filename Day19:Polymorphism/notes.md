@@ -1,7 +1,3 @@
-Here is the absolute final, completely refined, 100% error-free version of your Markdown Cheat Sheet for Day 19! Every single program matches up with your code, the formatting is flawless, and the emojis are perfectly placed. 
-
-Click **Copy code** and commit it directly to your GitHub repository! 🚀✨
-
 # 📅 Day 19 – Polymorphism
 
 Welcome to Day 19! 🚀 Today, we unlock the ultimate flexibility in Object-Oriented Programming. Polymorphism means **"Many Forms"**. It allows a single action to behave differently depending on the object performing it! 🎭
@@ -153,7 +149,7 @@ class Circle extends Shape {
 public class Program8 {
     public static void main(String[] args) {
         // 🔮 PARENT Reference = CHILD Object
-        Shape shape = new Circle(7); 
+        Shape shape = new Circle(); 
         shape.calculateArea(); // Output: Area of Circle! (JVM decides at runtime)
     }
 }

@@ -76,11 +76,11 @@ int age = 16;
 try {
     if (age < 18) {
         // 🎯 Manually throwing the exception!
-        throw new ArithmeticException("Age must be 18 or above.");
+        throw new IllegalArgumentException("Age must be 18 or above.");
     } else {
         System.out.println("You're eligible.");
     }
-} catch (ArithmeticException e) {
+} catch (IllegalArgumentException e) {
     System.out.println(e.getMessage());
 }
 ```
@@ -93,15 +93,15 @@ try {
 **🎯 Objective:** Pass the responsibility of handling the error to the caller.
 ```java
 // Method signature declares it throws an exception!
-static void checkAge(int age) throws ArithmeticException {
+static void checkAge(int age) throws IllegalArgumentException {
     if (age < 18) {
-        throw new ArithmeticException("Age must be 18 or above.");
+        throw new IllegalArgumentException("Age must be 18 or above.");
     }
     System.out.println("You are eligible.");
 }
 
 // In main method:
-// try { checkAge(19); } catch (ArithmeticException e) { ... }
+// try { checkAge(19); } catch (IllegalArgumentException e) { ... }
 ```
 
 ---
@@ -118,7 +118,7 @@ class InvalidAgeException extends Exception {
 
 // 2. Use it!
 static void ageCheck(int age) throws InvalidAgeException {
-    if (age < 18) throw new InvalidAgeException("Age must be above 18.");
+    if (age < 18) throw new InvalidAgeException("Age must be 18 or above.");
     System.out.println("You are eligible");
 }
 ```
@@ -190,6 +190,9 @@ class BankAccount {
     public BankAccount(double balance) { this.balance = balance; }
 
     public void withdraw(double amount) {
+        if (amount <= 0) {
+            throw new IllegalArgumentException("Amount must be positive.");
+        }
         if (amount > balance) {
             throw new IllegalArgumentException("Insufficient balance.");
         }

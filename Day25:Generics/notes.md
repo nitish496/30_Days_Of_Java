@@ -11,7 +11,7 @@ Generics allow you to pass Data Types (like `Integer` or `String`) as parameters
 - **`<T>` (Type Parameter):** Acts as a placeholder for ANY object data type.
 - **Type Safety:** The compiler forces you to use the correct data type, preventing runtime crashes!
 - **No Primitives:** Generics only work with Objects (`Integer`, `Double`), never primitives (`int`, `double`).
-- **Type Erasure:** Generics are secretly deleted by the compiler at runtime for backward compatibility.
+- **Type Erasure:** Generics are secretly deleted by the compiler (at compile time) for backward compatibility.
 
 ---
 
@@ -314,7 +314,7 @@ public class Program10 {
 ---
 
 # 🧠 5 Quick Interview Questions
-1. **What is Type Erasure?** Generics do not exist at runtime! The compiler erases the `<T>` tags and replaces them with `Object` to maintain backward compatibility with old Java versions.
+1. **What is Type Erasure?** Generics do not exist at runtime! The compiler erases the `<T>` tags and replaces them with `Object` (or with the bound, like `Number` for `<T extends Number>`) to maintain backward compatibility with old Java versions.
 2. **Can you use primitive types in Generics?** No. You must use Wrapper classes (`Integer`, `Double`).
 3. **What does `<T extends Number>` mean?** It is an Upper Bound. It restricts the Generic to only accept `Number` or its children.
 4. **What is a Wildcard `?` in Generics?** It represents an unknown type, extremely useful when passing generic collections to methods.
