@@ -1,36 +1,21 @@
-<div align="center">
+# 30 Days of Java
 
-# ☕ 30 Days of Java
+**A day-by-day practice track from syntax to a mini-project.**
 
-### 📘 Learn • 💻 Practice • 🚀 Build • 🎯 Master
+`Java 21+` · `30 lesson folders` · [Course license](LICENSE)
 
-> **Master Java from scratch in 30 days through structured lessons, hands-on coding, detailed notes, real-world examples, interview questions, and practical mini projects.**
+| Day | Day | Day | Day | Day |
+| --- | --- | --- | --- | --- |
+| [01 · Introduction](./Day01%3AIntroduction/) | [02 · Variables And DataTypes](./Day02%3AVariables_And_DataTypes/) | [03 · Operators](./Day03%3AOperators/) | [04 · Input & Output (Scanner Class)](./Day04%3AInput%20%26%20Output%20%28Scanner%20Class%29/) | [05 · Conditional Statements](./Day05%3AConditional%20Statements/) |
+| [06 · Loops](./Day06%3ALoops%20/) | [07 · Pattern Printing](./Day07%3A%20Pattern%20Printing/) | [08 · Array](./Day08%3AArray/) | [09 · Methods](./Day09%3AMethods/) | [10 · Strings](./Day10%3AStrings/) |
+| [11 · 2D Array](./Day11%3A2D%20Array/) | [12 · ArrayList](./Day12%3AArrayList/) | [13 · Wrapper Classes & Autoboxing](./Day13%3AWrapper%20Classes%20%26%20Autoboxing/) | [14 · ObjectOrientedProgramming](./Day14%3AObjectOrientedProgramming/) | [15 · Classes & Objects](./Day15%3AClasses%20%26%20Objects/) |
+| [16 · Constructors](./Day16%3AConstructors/) | [17 · Encapsulation](./Day17%3AEncapsulation/) | [18 · Inheritance](./Day18%3AInheritance/) | [19 · Polymorphism](./Day19%3APolymorphism/) | [20 · Abstraction](./Day20%3AAbstraction/) |
+| [21 · Interfaces](./Day21%3AInterfaces/) | [22 · Exception Handling](./Day22%3AException%20Handling/) | [23 · File Handling](./Day23%3A%20File%20Handling/) | [24 · CollectionsFrameworks](./Day24%3ACollectionsFrameworks/) | [25 · Generics](./Day25%3AGenerics/) |
+| [26 · MultiThreading](./Day26%3AMultiThreading/) | [27 · JavaFeatures](./Day27%3AJavaFeatures/) | [28 · JDBC (Java Database Connectivity)](./Day28%3AJDBC%20%28Java%20Database%20Connectivity%29/) | [29 · Mini-project](./Day29%3AMini-project/) | [30 · MiniProject](./Day30%3AMiniProject/) |
 
-🟧 **Java 21+** • 📅 **30 Days Challenge** • 🟢 **Status: Completed** • 📄 **MIT License**
+Start with a lesson, read the notes, and run one example on its own. Then change the input and predict what the program will print before running it again.
 
-### 📈 Course Progress
-
-## 📊 Progress
-
-```text
-██████████████████████████████  **100.0%**
-
-**Completed:** 30 / 30 Days
-```
-
-
-
-</div>
-
----
-
-### 🤝 Sponsor
-
-<a href="https://bizbot.zvo.cn" rel="nofollow sponsored" target="_blank">
-  <img src="https://cdn.weiunity.com/site/5402/news/aeb53efd70c3422a96549251af73a379.png" alt="BizBot - An AI-powered website" height="40">
-</a>
-
----
+The course materials use **CC BY-NC 4.0**. See the [license](LICENSE) for attribution and noncommercial reuse terms.
 
 # 📖 About This Repository
 
@@ -170,7 +155,7 @@ This repository is perfect for:
 
 ✅ Clean & Readable Code
 
-✅ Open Source and Free to Learn
+✅ Available for noncommercial learning under CC BY-NC 4.0
 
 ---
 
