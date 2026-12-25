@@ -51,6 +51,10 @@ abstract class Account {
     }
 
     public void withdraw(double amount) throws InsufficientFundsException {
+        if (amount <= 0) {
+            System.out.println("Amount must be positive.");
+            return;
+        }
         if (amount > balance) {
             throw new InsufficientFundsException("Not enough money. Balance: " + balance);
         }
@@ -102,6 +106,10 @@ class CurrentAccount extends Account {
     // Same method name, different rule: current accounts can go 5000 negative
     @Override
     public void withdraw(double amount) throws InsufficientFundsException {
+        if (amount <= 0) {
+            System.out.println("Amount must be positive.");
+            return;
+        }
         if (amount > balance + 5000) {
             throw new InsufficientFundsException("Overdraft limit crossed.");
         }
@@ -152,8 +160,20 @@ public class Main {
                 System.out.println("Please enter a valid number.");
             } catch (AccountNotFoundException | InsufficientFundsException e) {
                 System.out.println("Error: " + e.getMessage());
+            } catch (NoSuchElementException e) {
+                System.out.println("\nNo more input. Thank you!");
+                return;
             }
         }
+    }
+
+    // ---- Helper: read money (parseDouble also accepts "NaN" and "Infinity") ----
+    static double readAmount() {
+        double amount = Double.parseDouble(sc.nextLine());
+        if (!Double.isFinite(amount)) {
+            throw new NumberFormatException("Not a real amount");
+        }
+        return amount;
     }
 
     // ---- 1. Open Account ----
@@ -169,15 +189,22 @@ public class Main {
         System.out.print("Name: ");
         String name = sc.nextLine();
         System.out.print("Opening Balance: ");
-        double balance = Double.parseDouble(sc.nextLine());
+        double balance = readAmount();
+        if (balance < 0) {
+            System.out.println("Opening balance cannot be negative.");
+            return;
+        }
         System.out.print("Type (1 = Savings, 2 = Current): ");
         int type = Integer.parseInt(sc.nextLine());
 
         Account acc;
         if (type == 1) {
             acc = new SavingsAccount(accNo, name, balance);
-        } else {
+        } else if (type == 2) {
             acc = new CurrentAccount(accNo, name, balance);
+        } else {
+            System.out.println("Invalid account type.");
+            return;
         }
 
         accounts.put(accNo, acc);
@@ -212,14 +239,14 @@ public class Main {
     static void deposit() throws AccountNotFoundException {
         Account acc = findAccount();
         System.out.print("Amount: ");
-        acc.deposit(Double.parseDouble(sc.nextLine()));
+        acc.deposit(readAmount());
     }
 
     // ---- 4. Withdraw ----
     static void withdraw() throws AccountNotFoundException, InsufficientFundsException {
         Account acc = findAccount();
         System.out.print("Amount: ");
-        acc.withdraw(Double.parseDouble(sc.nextLine()));
+        acc.withdraw(readAmount());
     }
 
     // ---- 5. Show Interest ----
@@ -257,14 +284,21 @@ public class Main {
         }
 
         try (BufferedReader reader = new BufferedReader(new FileReader("accounts.txt"))) {
-            accounts.clear();
+            // Fill a new map first, so a damaged file can't wipe the current accounts
+            Map<Integer, Account> loaded = new LinkedHashMap<>();
             String line;
             while ((line = reader.readLine()) != null) {
-                String[] parts = line.split(",");
-                String type = parts[0];
-                int accNo = Integer.parseInt(parts[1]);
-                String name = parts[2];
-                double balance = Double.parseDouble(parts[3]);
+                // type,accNo,name,balance - the name itself may contain commas
+                int first = line.indexOf(',');
+                int second = line.indexOf(',', first + 1);
+                int last = line.lastIndexOf(',');
+                if (second == -1 || second == last) {
+                    throw new IOException("bad line: " + line);
+                }
+                String type = line.substring(0, first);
+                int accNo = Integer.parseInt(line.substring(first + 1, second));
+                String name = line.substring(second + 1, last);
+                double balance = Double.parseDouble(line.substring(last + 1));
 
                 Account acc;
                 if (type.equals("SAVINGS")) {
@@ -272,11 +306,14 @@ public class Main {
                 } else {
                     acc = new CurrentAccount(accNo, name, balance);
                 }
-                accounts.put(accNo, acc);
+                loaded.put(accNo, acc);
             }
+            accounts = loaded;
             System.out.println("Loaded " + accounts.size() + " accounts.");
         } catch (IOException e) {
             System.out.println("Could not load: " + e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Could not load: bad number in accounts.txt");
         }
     }
 }
