@@ -20,6 +20,7 @@ A **Class** is the blueprint used to define data and behavior. An **Object** is 
 public class Student {
     // 1. Instance Variables (Fields)
     String name;
+    int age;
     
     // 2. Methods (Behavior)
     void study() {

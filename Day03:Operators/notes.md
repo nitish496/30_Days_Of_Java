@@ -103,7 +103,7 @@ The modulus operator returns the **remainder** after division.
 
 ```java
 System.out.println(10 % 3); // Output: 1 
-// (Because 10 divided by 3 is 9, leaving a remainder of 1)
+// (Because 3 fits into 10 three times (3 x 3 = 9), leaving a remainder of 1)
 ```
 
 **Real-world uses for Modulus:**

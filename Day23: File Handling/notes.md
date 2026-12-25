@@ -118,7 +118,7 @@ public class Program5 {
         try {
             FileReader reader = new FileReader("new_file.txt");
             int data;
-            // .read() returns -1 when the file is empty!
+            // .read() returns -1 when there is nothing left to read!
             while ((data = reader.read()) != -1) {
                 System.out.print((char) data); // Convert int to char
             }
@@ -270,7 +270,7 @@ public class Program10 {
 2. **What exception is thrown if a file operation fails?** `IOException` (It is a Checked Exception, meaning the compiler forces you to handle it).
 3. **What is the difference between `FileWriter` and `BufferedWriter`?** `FileWriter` writes character-by-character (slow). `BufferedWriter` saves data to a temporary memory buffer and writes massive chunks at once (fast).
 4. **How do you append data without deleting the old data?** Pass `true` as the second argument: `new FileWriter("file.txt", true);`
-5. **Why MUST we call `.close()` on a writer?** If you don't close it, the data stuck in the memory buffer might never actually be flushed/written to the hard drive!
+5. **Why MUST we call `.close()` on a writer?** If you don't close it, the data stuck in the memory buffer might never actually be flushed/written to the hard drive! (The program files use `try (FileWriter writer = ...)`, called **try-with-resources**, which closes it for you even if something goes wrong.)
 
 ---
 

@@ -8,7 +8,7 @@ Today is all about **Master Revision, Architecture, and your Career Roadmap**.
 
 # 🗺️ The Complete 30-Day Journey
 ```text
-Day 1: Basics ➔ Day 10: OOP ➔ Day 20: Collections ➔ Day 26: Threads ➔ Day 28: JDBC ➔ Day 30: You! 🚀
+Day 1: Basics ➔ Day 14: OOP ➔ Day 24: Collections ➔ Day 26: Threads ➔ Day 28: JDBC ➔ Day 30: You! 🚀
 ```
 
 ---
@@ -289,7 +289,7 @@ public class Program10 {
 Before pushing ANY code to GitHub, check this list:
 - [ ] **DRY (Don't Repeat Yourself):** No copy-pasted code blocks. Use methods!
 - [ ] **KISS (Keep It Simple, Stupid):** Don't write 20 lines if 3 lines of Java 8 Streams can do it.
-- [ ] **Naming:** Use `CamelCase` for variables/methods, `PascalCase` for Classes.
+- [ ] **Naming:** Use `camelCase` for variables/methods, `PascalCase` for Classes.
 - [ ] **Modularity:** One class should do exactly ONE thing.
 - [ ] **Exception Handling:** Never leave empty `catch` blocks!
 - [ ] **Resources:** Always use `try-with-resources` for Files and JDBC to prevent memory leaks.

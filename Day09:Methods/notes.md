@@ -249,7 +249,7 @@ public class Program9 {
 # ⚠️ Common Mistakes & Best Practices
 
 ❌ **Using `return` in a `void` method:** You cannot return data if you promised Java `void`.
-❌ **Wrong parameter count:** If a method requires 2 parameters, passing only 1 will crash the program.
+❌ **Wrong parameter count:** If a method requires 2 parameters, passing only 1 is a compile error, so the program won't even run.
 ✅ **Meaningful Names:** Name methods exactly what they do (e.g. `checkEvenOdd`).
 ✅ **One Task:** A method should perform exactly ONE specific task.
 

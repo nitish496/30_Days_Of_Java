@@ -84,7 +84,7 @@ Welcome to Day 14! Today we stop writing simple scripts and start building softw
 # 7. Popular OOP Languages
 # =========================================
 **🎯 Objective:** Real-world applicability.
-- **Java:** Purely OOP. Used in Android, Enterprise Apps, and Banking.
+- **Java:** Built around OOP. Used in Android, Enterprise Apps, and Banking.
 - **C++:** Game Development (Unreal Engine).
 - **Python:** AI and Data Science.
 - **C#:** Windows Apps and Unity Games.
@@ -158,7 +158,7 @@ public class Main {
 2. Create a `Dog` class. Give it a `bark()` method. Call the method!
 3. Create a `Bank` class with a `balance` field. Write a method `deposit()` that adds money to the balance.
 4. Create a `Calculator` class with an `add()` method. Create an object and use it to add two numbers.
-5. Write a program that intentionally triggers a `NullPointerException` by declaring an object but forgetting the `new` keyword.
+5. Write a program that intentionally triggers a `NullPointerException` by setting an object variable to `null` instead of using `new`, then calling a method on it.
 
 ---
 
@@ -166,6 +166,6 @@ public class Main {
 
 ---
 
-# 🚀 Next Day Preview: Day 15 – Constructors
-Today, we manually assigned data to objects line-by-line (`s1.name = "Alice";`). This is slow!
-Tomorrow, we learn **Constructors**—special methods that allow us to build an object AND give it data in a single line of code!
+# 🚀 Next Day Preview: Day 15 – Classes & Objects
+Today, we got the big picture of OOP.
+Tomorrow, we go deeper into **Classes & Objects**—creating multiple objects, understanding references, and seeing how Stack and Heap memory work together!

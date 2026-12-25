@@ -337,7 +337,7 @@ public class Program10 {
                 }
             } 
             else if (choice == 3) {
-                System.out.println("Saving to file... Goodbye!");
+                System.out.println("Goodbye!");
                 break;
             } 
             else {

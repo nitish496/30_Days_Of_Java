@@ -220,7 +220,7 @@ public class Program07 {
         u1.join();
         u2.join();
 
-        // Expected 20000, but will be lower due to lost updates!
+        // Expected 20000, but will usually be lower due to lost updates!
         System.out.println("Expected: 20000, Actual: " + unsafe.getCount());
     }
 }
@@ -241,7 +241,7 @@ class SafeCounter08 {
     // SAFE! Only one thread can enter at a time.
     public synchronized void increment() { count++; }
 
-    public int getCount() { return count; }
+    public synchronized int getCount() { return count; }
 }
 
 public class Program08 {
@@ -298,7 +298,7 @@ public class Program09 {
 # =========================================
 # 10. Daemon Threads 👻
 # =========================================
-**🎯 Objective:** Create a low-priority background thread that dies automatically when the app closes.
+**🎯 Objective:** Create a background thread that dies automatically once all the normal threads have finished.
 📄 `Program10.java`
 ```java
 public class Program10 {
@@ -395,7 +395,7 @@ public class PoolDemo {
         pool.execute(task);
         pool.execute(task);
 
-        // Critical step to prevent memory leaks!
+        // Critical step: without it, the pool's threads keep the program running forever!
         pool.shutdown();
     }
 }
