@@ -6,6 +6,7 @@ class Student{
     char grade;
 
     void display(){
+        System.out.println("Student ID:"+studentId);
         System.out.println("Name:"+name);
         System.out.println("Course:"+course);
         System.out.println("age:"+age);
@@ -35,6 +36,7 @@ public class MiniProject{
 
 
          Student student2 = new Student();
+         student2.studentId = 102;
          student2.name = "Bob";
         student2.age = 21;
         student2.course = "Artificial Intelligence";

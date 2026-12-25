@@ -44,6 +44,9 @@ class BankAccount {
     }
 
     public void withdraw(double amount) {
+        if (amount <= 0) {
+            throw new IllegalArgumentException("Amount must be positive.");
+        }
         if (amount > balance) {
             // Throwing exception if balance is insufficient
             throw new IllegalArgumentException("Insufficient balance.");
@@ -139,7 +142,7 @@ public class Main {
     // =========================================
     static void ageCheck(int age) throws InvalidAgeException {
         if (age < 18) {
-            throw new InvalidAgeException("Age must be above 18.");
+            throw new InvalidAgeException("Age must be 18 or above.");
         }
         System.out.println("You are eligible.");
     }
@@ -194,14 +197,12 @@ public class Main {
     // =========================================
     static void program9() {
         System.out.println("===== Program 9: Checked Exception (File I/O) =====");
-        try {
-            // Attempting to read a file that might not exist
-            File file = new File("student.txt");
-            Scanner scanner = new Scanner(file);
+        // Attempting to read a file that might not exist
+        File file = new File("student.txt");
+        try (Scanner scanner = new Scanner(file)) {
             while (scanner.hasNextLine()) {
                 System.out.println(scanner.nextLine());
             }
-            scanner.close();
         } catch (FileNotFoundException e) {
             System.out.println("Exception Caught: File not found.");
         }
@@ -266,6 +267,6 @@ public class Main {
 End of Day 22
 
 Next Topic:
-Multithreading
+File Handling
 ==========================================
 */

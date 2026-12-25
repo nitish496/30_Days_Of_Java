@@ -188,7 +188,9 @@ class Bank {
     }
 
     public void withdraw(double amount) {
-        if (amount > 0 && amount <= balance) {
+        if (amount <= 0) {
+            System.out.println("Invalid Withdrawal Amount!");
+        } else if (amount <= balance) {
             balance -= amount;
             System.out.println("₹" + amount + " Withdrawn Successfully.");
         } else {
