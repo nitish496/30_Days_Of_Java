@@ -5,7 +5,7 @@ class SafeCounter08 {
 
     public synchronized void increment() { count++; }
 
-    public int getCount() { return count; }
+    public synchronized int getCount() { return count; }
 }
 
 public class Program08 {
