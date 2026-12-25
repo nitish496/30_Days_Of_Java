@@ -125,22 +125,42 @@ class StudentManager {
             return;
         }
         try (BufferedReader reader = new BufferedReader(new FileReader(FILE_NAME))) {
+            // Fill a new map first, so a damaged file can't wipe the current students
+            Map<Integer, Student> loaded = new LinkedHashMap<>();
             String line;
-            students.clear();
             while ((line = reader.readLine()) != null) {
-                String[] parts = line.split(",");
-                students.put(Integer.parseInt(parts[0]),
-                        new Student(Integer.parseInt(parts[0]), parts[1], Integer.parseInt(parts[2])));
+                // id is before the first comma, marks after the last one (a name may contain commas)
+                int first = line.indexOf(',');
+                int last = line.lastIndexOf(',');
+                if (first == last) {
+                    throw new IOException("bad line: " + line);
+                }
+                int id = Integer.parseInt(line.substring(0, first));
+                String name = line.substring(first + 1, last);
+                int marks = Integer.parseInt(line.substring(last + 1));
+                loaded.put(id, new Student(id, name, marks));
             }
+            students = loaded;
             System.out.println("Data loaded from " + FILE_NAME);
         } catch (IOException e) {
             System.out.println("Error loading file: " + e.getMessage());
+        } catch (NumberFormatException e) {
+            System.out.println("Error loading file: bad number in " + FILE_NAME);
         }
     }
 }
 
 // ---- Main application ----
 public class Main {
+    // Marks must be 0-100, same rule as Day 17
+    static int readMarks(Scanner sc) {
+        int marks = Integer.parseInt(sc.nextLine());
+        if (marks < 0 || marks > 100) {
+            throw new IllegalArgumentException("Marks must be between 0 and 100.");
+        }
+        return marks;
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         StudentManager manager = new StudentManager();
@@ -168,7 +188,7 @@ public class Main {
                         System.out.print("Enter Name: ");
                         String name = sc.nextLine();
                         System.out.print("Enter Marks: ");
-                        int marks = Integer.parseInt(sc.nextLine());
+                        int marks = readMarks(sc);
                         manager.addStudent(new Student(id, name, marks));
                         break;
 
@@ -185,7 +205,7 @@ public class Main {
                         System.out.print("Enter ID: ");
                         int uid = Integer.parseInt(sc.nextLine());
                         System.out.print("Enter new marks: ");
-                        manager.updateMarks(uid, Integer.parseInt(sc.nextLine()));
+                        manager.updateMarks(uid, readMarks(sc));
                         break;
 
                     case 5:
@@ -215,8 +235,11 @@ public class Main {
                 }
             } catch (NumberFormatException e) {
                 System.out.println("Error: Please enter a valid number.");
-            } catch (StudentNotFoundException e) {
+            } catch (StudentNotFoundException | IllegalArgumentException e) {
                 System.out.println("Error: " + e.getMessage());
+            } catch (NoSuchElementException e) {
+                System.out.println("\nNo more input. Goodbye!");
+                return;
             }
         }
     }
