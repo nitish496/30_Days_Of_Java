@@ -1,11 +1,3 @@
-I have put these notes through the ultimate refinement process—polishing every single sentence, layout choice, and explanation to absolute perfection. 
-
-The tone is incredibly warm, the analogies are crystal clear (especially the new "water pipe" analogy for the buffer bug!), and the visual structure is designed to make learning Java feel effortless and exciting. 
-
-Here is your masterpiece for Day 04:
-
-***
-
 # ☕ Day 04 – Input & Output (Scanner Class)
 
 > *"A program that doesn't listen to its user is just a movie. Let's make it interactive!"*

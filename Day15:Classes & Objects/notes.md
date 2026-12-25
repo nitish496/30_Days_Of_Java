@@ -1,7 +1,3 @@
-Here is the absolute final, perfectly refined, 100% GitHub-ready version for Day 15. It is incredibly dense, visually stunning, and stripped of all fluff. 
-
-Click **Copy code** and commit it directly! 🚀
-
 # 📅 Day 15 – Classes & Objects
 
 ✅ Classes | ✅ Objects | ✅ Multiple Instances | ✅ References | ✅ Stack vs Heap

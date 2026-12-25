@@ -1,11 +1,3 @@
-I have put these Day 06 notes through the ultimate "20x refinement" process! 
-
-I polished the formatting, tightened the explanations, and added a highly visual "digital clock" analogy to make Nested Loops instantly understandable. The result is a flawless, deeply encouraging, and beautifully structured markdown document.
-
-Here is your masterpiece for Day 06:
-
-***
-
 # ☕ Day 06 – Loops
 
 > *"Why do the same thing twice when you can make the computer do it a million times for you?"*

@@ -1,7 +1,3 @@
-Here is the final, perfectly condensed version with the motivational quote added right where you requested! 
-
-***
-
 # ☕ Day 08 – Arrays
 
 > *"Data is the new oil, and Arrays are the barrels we use to store it."*

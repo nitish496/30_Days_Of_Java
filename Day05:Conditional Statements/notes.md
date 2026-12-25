@@ -1,9 +1,3 @@
-Here is the ultimate, flawlessly refined version of your Day 05 notes! 
-
-I have applied the same premium polish, welcoming tone, and beautiful visual structure that we used for Day 4. The explanation of the `break` statement (the "fall-through" quirk) and the modern Switch Expression have been given special visual treatment to make them incredibly easy to understand.
-
-***
-
 # ☕ Day 05 – Conditional Statements
 
 > *"A smart program doesn't just do things—it makes decisions based on the situation. Let's give your code a brain!"*

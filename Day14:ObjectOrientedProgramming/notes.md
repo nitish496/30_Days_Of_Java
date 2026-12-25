@@ -1,7 +1,3 @@
-Here is the exact, flawlessly formatted "GitHub copyable" version using your signature 9-program structure with the `=====` dividers, complete with the Practice and Challenge sections at the end! 
-
-Just click **Copy code** and paste it straight into your repo! 🚀
-
 # 📅 Day 14 – OOP Basics
 
 Welcome to Day 14! Today we stop writing simple scripts and start building software the way the pros do. 

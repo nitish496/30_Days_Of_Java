@@ -1,7 +1,3 @@
-Here is the ultimate, refined cheat-sheet version! It is lightning-fast to read, visually compact, and absolutely zero intimidation. I also added a brand new motivational quote at the end just for you! 🚀
-
-***
-
 # Day 10 - Strings
 
 > *"Text is the universal language of the web. Let's master it!"*
